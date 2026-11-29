@@ -1,6 +1,6 @@
 /* Islamic Azkar Pro — Service Worker
    100% offline app shell. Network-first for navigation, stale-while-revalidate for static assets. */
-const CACHE = "azk-pro-v113-asma-i18n";
+const CACHE = "azk-pro-v114-asma-i18n";
 
 const CORE = [
 	"./",
