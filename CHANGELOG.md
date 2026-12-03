@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Week ending 2026-12-03
+
+- Commits: 11 | Files changed: 3
+- Breakdown: 11 feat
+- Data catalogs enriched (see individual entries above); service worker cache advanced each change.
+
+
 ### Week ending 2026-11-19
 
 - Commits: 6 | Files changed: 3
